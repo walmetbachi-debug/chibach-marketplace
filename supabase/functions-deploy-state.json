@@ -1,0 +1,21 @@
+{
+  "projectId": "73614603",
+  "functions": {
+    "payment-initialize": {
+      "hasChanged": false,
+      "hash": "0797bf5568077478bc7e06b644f34743b7c612acdf17215f86e641a954912763"
+    },
+    "payment-verify": {
+      "hasChanged": false,
+      "hash": "23a0a7de3522e35d1b59c7252623c94ff2d4999ac8161c680eb9fdabdb5e0a2a7cdd535d6a34d9b4256e7e629a56e86192e180e6ff6eb3c6e6b686e47dfdb023"
+    },
+    "payment-webhook": {
+      "hasChanged": false,
+      "hash": "9707940dab6fd7ef638ccecd68243a106acbda8a177c7ddea35ef30a1710e2407cdd535d6a34d9b4256e7e629a56e86192e180e6ff6eb3c6e6b686e47dfdb023"
+    },
+    "provision-admin": {
+      "hasChanged": false,
+      "hash": "daa26fb19bee446e2a5fb183fe27bfc6a9f381b434681c367f9b7306c3bfb595"
+    }
+  }
+}
